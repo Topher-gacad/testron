@@ -1,0 +1,19 @@
+{
+  "name": "testron-server",
+  "version": "1.0.0",
+  "description": "Testron backend — Express API server with Playwright runner, SQLite storage, and AI provider integration",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.7.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "playwright": "^1.50.1",
+    "uuid": "^11.1.0",
+    "ws": "^8.18.0"
+  }
+}

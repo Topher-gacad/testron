@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --version)",
+      "Bash(npm create:*)",
+      "Bash(cd:*)",
+      "Bash(npm install:*)",
+      "Bash(timeout 5 node src/index.js)",
+      "Bash(npx vite:*)",
+      "Bash(npx playwright:*)",
+      "Bash(npx kill-port:*)",
+      "Bash(taskkill //F //FI \"WINDOWTITLE eq *node*\")",
+      "Bash(node test-runner.js)",
+      "Bash(timeout 4 node src/index.js)",
+      "Bash(node -e \":*)",
+      "Bash(node:*)"
+    ]
+  }
+}
